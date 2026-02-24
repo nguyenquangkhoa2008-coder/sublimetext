@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <form action="tin2.html">
+
+    <title>Báo tường 12A6</title>
+    <style>
+      p.custom-border{padding: 30px; border-style:solid;}
+      body{background-color:#FF6600; font-family:Arial;}
+      .box{width:90%;margin:auto;background:#fff;padding:15px}
+      h1{text-align:center;color:red}
+      h2{text-align:center}
+      .media{display:flex;gap:15px}
+      .imgs{width:60%;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+      .imgs img{width:100%;height:140px;object-fit:cover}
+      video{width:40%;height:300px}
+    </style>
+</head>
+
+<body>
+  <div class="box">
+  <strong><h1>Hội trại trường THPT Di Linh</h1></strong>
+  <strong><h2>Lớp 12A6</h2></strong>
+
+    <p class="custom-border"><b>Trò chơi</b><br>  Tuổi trẻ là quãng thời gian đẹp nhất của đời người, vậy tại sao lại không hết mình khi có cơ hội, trò chơi trong hội trại trường THPT Di Linh là nơi tuyệt vời để ta có thể thể hiện năng khiếu, cá tính của bản thân!</p>
+    <p class="custom-border"><b>Văn nghệ</b><br>  Trong không khí hân hoan khi xuân đến, cùng cái "nóng" trong không khí tại hội trại mùa xuân năm 2026 của trường THPT Di Linh, tiết mục múa của tập thể 12A6 với sự uyển chuyển, lôi cuốn sẽ tạo nên một dấu ấn khó phai mờ trong tâm trí của người xem!</p>
+
+  <div class="media">
+  <div class="imgs">
+    <img src="anh1.jpg">
+    <img src="anh2.jpg">
+    <img src="anh3.jpg">
+    <img src="anh4.jpg">
+  </div>
+  <video controls src="video.mp4"></video>
+  </div>
+
+  <h3>Gửi lời nhắn</h3>
+    <strong><label>Email:<input type="text" name= "txtEmail"></label></strong><br>
+    <strong><label>Bình luận:<textarea name="txtComment" rows="6" cols="40"></textarea></label></strong><br>
+    <input type= "submit" name= "cmd" value= "Gửi">
+  </div>
+</body>
+</html>
